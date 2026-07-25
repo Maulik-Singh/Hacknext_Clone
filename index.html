@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HackNEXt 1.0 | AI Healthcare Hackathon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="mouse-glow"></div>
+
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
+
+    <nav>
+        <a href="index.html#home" class="logo">HackNEXt 1.0</a>
+        <ul>
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#about">About</a></li>
+            <li><a href="problems.html">Problems</a></li>
+            <li><a href="index.html#info">Guidelines</a></li>
+            <li><a href="index.html#timeline">Timeline</a></li>
+            <li><a href="index.html#prizes">Prizes</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-badge">AI_CORE_ACTIVE • SYS.SECURE</div>
+            <h1>Step into the <span class="gradient-text">Future</span></h1>
+            <p class="subtitle">A 24-hour premium hackathon building AI systems that save lives.</p>
+            
+            <div class="timer">
+                <div class="time-box"><span id="days">00</span><label>Days</label></div>
+                <div class="time-box"><span id="hours">00</span><label>Hours</label></div>
+                <div class="time-box"><span id="mins">00</span><label>Mins</label></div>
+                <div class="time-box"><span id="secs">00</span><label>Secs</label></div>
+            </div>
+
+            <div style="margin-bottom: 40px;">
+                <a href="#about" class="btn-outline">> Initialize Sequence</a>
+                <a href="#info" class="btn-outline">[ Read Docs ]</a>
+            </div>
+
+            <div style="color: var(--text-muted); font-size: 0.9rem; letter-spacing: 1px; text-transform: uppercase;">
+                <p style="margin-bottom: 10px;">Sponsored By <strong>Indigital Technologies LLP</strong></p>
+                <p>Organized By <strong>AI Aethra Club x CSI (Dept of Computer Engineering - TCET)</strong></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="container">
+        <div class="about-grid">
+            <div class="about-content">
+                <h2 style="font-family: 'Space Mono', monospace; font-size: 1rem; color: var(--primary);">> INITIALIZE SEQUENCE</h2>
+                <h3 style="font-size: 3rem; margin-bottom: 20px;">Beyond The <br><span class="gradient-text">Terminal</span></h3>
+                <p>HackNEXT 1.0 is not just a hackathon; it's a high-stakes proving ground for developers, designers, and AI architects. We are converging to build systems that intercept real-world crises before they strike.</p>
+                <p>The neural networks you train and the interfaces you design over these 24 hours have the power to reshape the medical cybersecurity and telehealth landscape.</p>
+            </div>
+            <div class="card" style="text-align: center; padding: 50px;">
+                <h3 style="font-size: 5rem; color: var(--primary); font-family: 'Space Mono'; line-height: 1;">24</h3>
+                <p style="font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px;">Hours</p>
+                <div style="height: 1px; background: rgba(255,255,255,0.1); margin: 20px 0;"></div>
+                <h3 style="font-size: 3rem; color: var(--accent); font-family: 'Space Mono'; line-height: 1;">1</h3>
+                <p style="font-size: 1.2rem; text-transform: uppercase; letter-spacing: 2px;">Mission</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="problems-old" class="container">
+        <h2 class="section-title">Hackathon <span class="gradient-text">Tracks</span></h2>
+        <div class="info-grid">
+            <div class="card">
+                <h3 style="margin-bottom: 15px; color: #fff;">🩺 Smart Health Monitoring</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Build platforms that continuously track vitals, detect anomalies, and alert caregivers in real time using AI-driven sensors and data streams.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom: 15px; color: #fff;">🧠 AI Diagnostic & Prediction</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Design systems that analyze medical data to predict diseases, assist diagnosis, and provide early warnings before conditions become critical.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom: 15px; color: #fff;">🛡️ Digital Wellness</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Create intelligent chatbots and virtual assistants that guide users through mental health routines with secure, private architectures.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom: 15px; color: #fff;">📊 Predictive Analytics</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Develop dashboards that visualize patient trends, hospital loads, and outbreak patterns using ML models on massive healthcare datasets.</p>
+            </div>
+            <div class="card">
+                <h3 style="margin-bottom: 15px; color: #fff;">🌐 Remote Telehealth</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Engineer telehealth systems that connect patients to care remotely — powered by AI triage, smart scheduling, and real-time diagnostics.</p>
+            </div>
+            <div class="card" style="border-color: var(--accent);">
+                <h3 style="margin-bottom: 15px; color: #fff;">♾️ And Beyond</h3>
+                <p style="color: var(--text-muted); font-size: 0.95rem;">Not limited to the above. Any breakthrough ML/AI solution tackling real problems is welcome.</p>
+            </div>
+        </div>
+
+        <h4 style="text-align: center; margin-top: 40px; color: var(--text-muted); letter-spacing: 2px;">AUTHORIZED ARCHITECTURES</h4>
+        <div class="tech-tags">
+            <span>TensorFlow</span><span>PyTorch</span><span>Hugging Face</span>
+            <span>React</span><span>Next.js</span><span>FastAPI</span>
+            <span>Node.js</span><span>Docker</span><span>AWS</span>
+            <span>MongoDB</span><span>Web3</span><span>OpenCV</span>
+        </div>
+    </section>
+
+    <section id="info" class="container">
+        <h2 class="section-title">Access <span class="gradient-text">Granted</span></h2>
+        <p style="text-align: center; margin: -30px auto 50px; color: var(--text-muted); max-width: 600px;">
+            Mission briefing protocols established. Review rules, tracks, and requirements carefully before deploying your team into the mainframe.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-box"><h4>Event Type</h4><p>Online Hackathon</p></div>
+            <div class="info-box"><h4>Mode</h4><p>Individual / Team Participation</p></div>
+            <div class="info-box"><h4>Team Size</h4><p>1-4 Members</p></div>
+            <div class="info-box"><h4>Registration</h4><p>Open Now - 10 Apr 2026</p></div>
+            <div class="info-box"><h4>Event Start</h4><p>11 Apr 2026 - 3:00 PM</p></div>
+            <div class="info-box"><h4>Event End</h4><p>12 Apr 2026 - 3:00 PM</p></div>
+        </div>
+
+        <div class="split-section">
+            <div class="card">
+                <h3 style="font-size: 1.8rem; margin-bottom: 20px; color: #fff;">Target Profile</h3>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">HackNEXt 1.0 is a 24-hour online hackathon focused on building real-world solutions using AI and Machine Learning, especially in the healthcare domain.</p>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">Participants will tackle problem statements related to smart health monitoring, AI-based diagnostics, and digital healthcare systems, aiming to create impactful and scalable solutions.</p>
+                <p style="color: var(--text-muted); margin-bottom: 15px;">The hackathon encourages innovation, teamwork, and rapid prototyping, giving participants hands-on experience with modern technologies while solving meaningful real-world challenges.</p>
+                <p style="color: var(--text-muted);">HackNEXt 1.0 is not just a competition - it is an opportunity to innovate, learn, and create solutions that truly matter.</p>
+            </div>
+            <div class="card" style="display: flex; flex-direction: column; justify-content: center; text-align: center; border-color: var(--primary);">
+                <p style="font-family: 'Space Mono'; color: var(--primary); margin-bottom: 10px;">[ EVENT PULSE ]</p>
+                <h3 style="font-size: 3.5rem; line-height: 1.1; margin-bottom: 20px;">24 HRS.<br><span class="gradient-text">REAL IMPACT.</span></h3>
+                <p style="color: var(--text-muted);">Execute protocols to drastically improve diagnosis and global healthcare delivery systems.</p>
+            </div>
+        </div>
+
+        <div class="split-section">
+            <div class="list-card">
+                <h3>Eligibility Criteria</h3>
+                <ul>
+                    <li>Open to all college students and aspiring developers interested in AI/ML and healthcare innovation.</li>
+                    <li>Students from all branches are welcome (CSE, IT, EXTC, Mechanical, and others).</li>
+                    <li>Open to all academic years, from first year to final year.</li>
+                    <li>Open to participants across India.</li>
+                    <li>Individuals and teams can register (team size up to 3).</li>
+                    <li>Anyone passionate about building impactful solutions is encouraged to participate.</li>
+                </ul>
+            </div>
+            <div class="list-card">
+                <h3>Rules and Guidelines</h3>
+                <ul>
+                    <li>Maintain professional and respectful behavior toward participants and organizers.</li>
+                    <li>Use of offensive, harmful, or inappropriate content is prohibited.</li>
+                    <li>All submissions must be original work.</li>
+                    <li>Plagiarism or copying complete external projects leads to immediate disqualification.</li>
+                    <li>Only registered members can be part of a team.</li>
+                    <li>Collaboration is allowed only within the same registered team.</li>
+                    <li>Teams with incomplete or inaccessible repositories may be disqualified.</li>
+                    <li>Violation of deadlines, rules, or fair-play standards may lead to disqualification.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="split-section">
+            <div class="list-card">
+                <h3>Submission Protocol</h3>
+                <ul>
+                    <li>GitHub repository link (mandatory, private repo).</li>
+                    <li>All team members added as collaborators in the repository.</li>
+                    <li>Access granted to the Aethra Club GitHub account.</li>
+                    <li>Project documentation or PPT covering approach, architecture, stack, and key features.</li>
+                    <li>Demo video (2-5 minutes) is optional but strongly recommended.</li>
+                </ul>
+                
+                <h3 style="margin-top: 40px;">Deadline Constraints</h3>
+                <ul>
+                    <li>Submission window is 12 Apr 2026, 3:00 PM to 4:00 PM.</li>
+                    <li>Late submissions are not accepted.</li>
+                    <li>Ensure repository is complete and accessible before deadline.</li>
+                </ul>
+
+                <h3 style="margin-top: 40px;">Naming Syntax</h3>
+                <ul>
+                    <li>Repository name: TeamName_ProjectName</li>
+                    <li>Presentation file: TeamName_Presentation</li>
+                    <li>Demo video: TeamName_Demo</li>
+                </ul>
+            </div>
+            
+            <div class="list-card">
+                <h3>Required Data Fields</h3>
+                <ul>
+                    <li>Full Name</li>
+                    <li>Email Address</li>
+                    <li>Phone Number</li>
+                    <li>College Name</li>
+                    <li>Branch / Stream</li>
+                    <li>Year of Study</li>
+                    <li>Skills (languages, frameworks, tools)</li>
+                    <li>GitHub Profile Link</li>
+                    <li>LinkedIn Profile Link</li>
+                    <li>Resume (optional)</li>
+                    <li>Team Name</li>
+                    <li>Team Members Names and Emails</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="split-section">
+            <div class="card">
+                <h3 style="font-size: 1.8rem; margin-bottom: 10px; color: #fff;">Command Center</h3>
+                <h4 style="color: var(--primary); font-family: 'Space Mono'; margin-bottom: 20px;">AETHRA CLUB, TCET</h4>
+                <p style="color: var(--text-muted); margin-bottom: 30px;">Aethra Club is the official technical club of TCET focused on innovation, creativity, and technical excellence. The club organizes hackathons, workshops, and competitions that help students solve real-world problems with modern technology.</p>
+                <a href="https://github.com/Aethra-Comp" target="_blank" class="btn-outline" style="margin:0;">ACCESS GITHUB REPO</a>
+            </div>
+            <div class="list-card">
+                <h3>Knowledge Base & Attachments</h3>
+                <ul style="font-family: 'Space Mono'; font-size: 0.9rem;">
+                    <li>[0] Official GitHub: https://github.com/Aethra-Comp</li>
+                    <li>[1] AI/ML learning resources, healthcare datasets, and architecture references.</li>
+                    <li>[2] Useful docs: TensorFlow, PyTorch, Hugging Face, and deployment platforms.</li>
+                    <li>[3] Suggested tools: AWS, GCP, Firebase, Docker.</li>
+                    <li>[4] Banner suggestion: 1200 x 400 px with title, date, and key highlights.</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+
+    <section id="timeline" class="container">
+        <h2 class="section-title">The <span class="gradient-text">Sequence</span></h2>
+        <p style="text-align: center; margin: -30px auto 50px; color: var(--text-muted); max-width: 600px;">Follow the chronological mission flow from registration deadline to the final evaluation phase. Deviations will not be tolerated.</p>
+
+        <div class="timeline-wrapper">
+            <div class="timeline-item">
+                <span class="time-date">Apr 10 || 11:59 PM</span>
+                <div class="timeline-content">
+                    <h4>Registration Closes</h4>
+                    <p>Final registration deadline for individual participants and teams.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">Apr 11 || 3:00 PM</span>
+                <div class="timeline-content">
+                    <h4>Problem Statement Release</h4>
+                    <p>Problem statements are shared via official WhatsApp group or Aethra Club platform.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">Apr 11 || 3:00 PM</span>
+                <div class="timeline-content">
+                    <h4>Coding Round Starts</h4>
+                    <p>Build your AI/ML healthcare solution within the next 24 hours.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">Apr 12 || 3:00 PM</span>
+                <div class="timeline-content">
+                    <h4>Coding Round Ends</h4>
+                    <p>Main hackathon development window closes.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">Apr 12 || 3:00 PM - 4:00 PM</span>
+                <div class="timeline-content">
+                    <h4>Submission Window</h4>
+                    <p>Submit GitHub repo, presentation, and optional demo video before the final cutoff.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">Apr 12 || Post Submission</span>
+                <div class="timeline-content">
+                    <h4>Demo & Judging</h4>
+                    <p>Projects are evaluated on innovation, technical quality, and real-world healthcare impact.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <span class="time-date">TBA</span>
+                <div class="timeline-content">
+                    <h4>Results Announcement</h4>
+                    <p>Winner and runner-up are announced after evaluation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prizes" class="container">
+        <h2 class="section-title">The <span class="gradient-text">Bounty</span></h2>
+        <p style="text-align: center; font-size: 1.2rem; color: var(--text-muted); margin-top: -40px; margin-bottom: 50px;">Total Prize Pool — ₹5,000</p>
+        
+        <div class="prizes-grid">
+            <div class="prize-card gold">
+                <p style="font-family: 'Space Mono'; letter-spacing: 2px;">1ST WINNER</p>
+                <div class="prize-amt">Cash Prize</div>
+                <ul>
+                    <li>Certificate of Achievement</li>
+                    <li>Top Team Recognition</li>
+                    <li>Feature on Aethra Channels</li>
+                </ul>
+            </div>
+            <div class="prize-card" style="border-color: rgba(255,255,255,0.2);">
+                <p style="font-family: 'Space Mono'; letter-spacing: 2px; color: silver;">2ND RUNNER UP</p>
+                <div class="prize-amt gradient-text">Cash Prize</div>
+                <ul>
+                    <li>Certificate of Achievement</li>
+                    <li>Special Recognition</li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="sys-info">
+            SYSTEM INFO: All successfully evaluated squads receive a verified certificate of participation. Final evaluations conclude on APR 12, 2026.
+        </div>
+    </section>
+
+    <section id="faq" class="container">
+        <h2 class="section-title">Terminal <span class="gradient-text">FAQs</span></h2>
+        <p style="text-align: center; margin: -30px auto 40px; color: var(--text-muted);">Access clearance rules, submission directives, and judging protocols below.</p>
+        
+        <div class="faq-container">
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">01</span> Who can participate?</summary>
+                <div class="faq-content">Open to all college students, from first year to final year, across India.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">02</span> What is the team size limit?</summary>
+                <div class="faq-content">You can participate individually or in a team of up to 4 members.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">03</span> Is it free for TCET students?</summary>
+                <div class="faq-content">Please refer to the internal college directives regarding entry protocols.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">04</span> When does registration end?</summary>
+                <div class="faq-content">Registration closes on April 10, 2026, at 11:59 PM.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">05</span> When is the problem statement released?</summary>
+                <div class="faq-content">Problem statements will be shared on April 11, 2026, at 3:00 PM via official channels.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">06</span> How do we submit?</summary>
+                <div class="faq-content">Submissions are made via a private GitHub repository shared with the organizers, containing your code and presentation.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">07</span> Can we use pretrained models?</summary>
+                <div class="faq-content">Yes, using standard pretrained models and authorized architectures (TensorFlow, PyTorch, Hugging Face, etc.) is allowed and encouraged.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">08</span> What needs to be submitted?</summary>
+                <div class="faq-content">GitHub repository link, project documentation/PPT, and an optional (but recommended) 2-5 minute demo video.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">09</span> What leads to disqualification?</summary>
+                <div class="faq-content">Plagiarism, offensive content, missing deadlines, or incomplete/inaccessible repositories will lead to immediate disqualification.</div>
+            </details>
+            <details>
+                <summary><span style="font-family: 'Space Mono'; color: var(--primary); margin-right: 15px;">10</span> What is the mode?</summary>
+                <div class="faq-content">The hackathon will be conducted strictly as an Online Event.</div>
+            </details>
+        </div>
+    </section>
+
+    <section class="container" style="text-align: center; padding-top: 20px;">
+        <p style="font-family: 'Space Mono'; letter-spacing: 2px; color: var(--text-muted); font-size: 0.9rem; margin-bottom: 10px;">PRIMARY NODE SUPPORTER</p>
+        <h2 style="font-size: 2.5rem; margin-bottom: 40px;">Powered By <br><span class="gradient-text">Indigital Technologies LLP</span></h2>
+        
+        <div class="card" style="max-width: 900px; margin: 0 auto; text-align: left; padding: 40px;">
+            <p style="color: var(--text-muted); margin-bottom: 15px;">We gratefully acknowledge our sponsor for supporting HackNEXt 1.0 and empowering the development of next-generation critical AI and healthcare networks.</p>
+            <p style="color: var(--text-muted); margin-bottom: 15px;">Our mission is to empower the provider, patients and other constituents for better healthcare & better patient outcomes through technology driven initiatives.</p>
+            <p style="color: var(--text-muted); margin-bottom: 15px;">We are revolutionizing the way people use technology in their day-to-day lives. We are a leading pharmaceutical inspired, healthcare driven and research based technology company. We have launched unique platforms with aim to provide seamless technology solutions for clinics and hospitals by providing ways to make the experience more efficient, connected and cost effective.</p>
+            <p style="color: var(--text-muted); margin-bottom: 30px;">Indigital Technologies has developed an internationally adopted, simple to use & easy to navigate platform that is changing how doctors treat patients. Our more than half a decade journey has led us towards innovative and unique healthcare platforms. Indigital Technologies is revolutionizing the healthcare industry with its highly secured, innovative and easy-to-use technologies for patient education, in-clinic risk stratification and doctor connect initiatives.</p>
+            
+            <a href="https://indigitalit.com" target="_blank" class="btn-outline" style="margin:0;">> ACCESS INDIGITALIT.COM</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <h4 style="font-size: 1.5rem; font-weight: 800; color: var(--primary);">HackNEXt 1.0</h4>
+                <p>The most powerful medicine will come from a line of code.</p>
+                <p class="tech-font" style="margin-top: 15px; color: var(--accent);">Apr 11–12, 2026 // Secure Server<br>T-ZERO: 15:00 HRS SYS.TIME [+24H CYCLE]</p>
+            </div>
+            <div class="footer-col">
+                <h4>Links</h4>
+                <a href="https://github.com/Aethra-Comp">[ GitHub ]</a>
+                <a href="#">[ Instagram ]</a>
+                <a href="#">[ LinkedIn ]</a>
+                <a href="#">[ Email ]</a>
+                <a href="https://github.com/Aethra-Comp" style="margin-top: 15px; color: var(--primary);">Source Code Access</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support / Emergency Comms</h4>
+                <p>Prince Maurya<br><span class="tech-font" style="color: #fff;">+91 9987742369</span></p>
+                <p style="margin-top: 10px;">Aaryan Koradia<br><span class="tech-font" style="color: #fff;">+91 9029392222</span></p>
+                <p style="margin-top: 10px;">Shawn<br><span class="tech-font" style="color: #fff;">+91 8657070022</span></p>
+            </div>
+        </div>
+        <div class="copyright">
+            <p>SYS.REQ.2026 // HackNEXt 1.0 • Built via AI Aethra Club x CSI Core • Initialized by AI Aethra Club</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
